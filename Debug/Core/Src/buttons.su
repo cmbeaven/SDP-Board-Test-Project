@@ -1,0 +1,4 @@
+../Core/Src/buttons.c:13:6:selectButtonCallback	4	static
+../Core/Src/buttons.c:17:6:backButtonCallback	4	static
+../Core/Src/buttons.c:23:6:ENCACallback	8	static
+../Core/Src/buttons.c:33:6:ENCBCallback	8	static
